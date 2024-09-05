@@ -3,8 +3,9 @@ Especificação de requisitos de sofware
 
 ### Índice
 1. [Objetivo do documento](#ancora_obj_doc)
+
 2. [Caso de uso 1: Pesquisar disponibilidades](#caso_de_uso1)
-   
+
    2.1 [Especificação](#especificacao1)
    
    2.2 [Fluxo principal](#fluxp1)
@@ -14,7 +15,7 @@ Especificação de requisitos de sofware
    2.4 [Fluxo de exceção](#fluex1)
 
    2.5 [Regras de negócio](#rn1)
-   
+
 3. [Caso de uso 2: Realizar uma reserva](#caso_de_uso2)
 
    3.1 [Especificação](#especificacao2)
@@ -78,6 +79,19 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |10. O cliente clica em _"Fazer reserva"_ dentro da tela de detalhes.| 10. O sistema redireciona o cliente para uma jornada de reserva.|
 
 #### Fluxos alternativos <a name = "fluxal1"></a>
+1. Cliente clica em _"Fazer reserva"_ sem passar pela tela de detalhes
+
+|Ações do cliente| Ações do sistema|
+|----------------|-----------------|
+|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 3 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_ e _"Data de checkout"_.|
+|2. O cliente clica no campo _"Cidade de Destino"_.| 2. O sistema exibe uma barra de busca e, abaixo dela, uma lista com todas as cidades disponíveis para pesquisar ordenadas em ordem alfabética.|
+|3. O cliente busca por uma cidade na barra de busca. | 3. O sistema filtra as cidades da lista com base nos caracteres que o usuário insere na barra de pesquisa.|
+|4. O cliente seleciona uma das cidades exibidas. | 4. O sistema retorna para a tela inicial com o campo _"Cidade de Destino"_ preenchido.|
+|5. O cliente clica no campo _"Data de check-in"_. |  5. O sistema abre um calendário do mês atual com o dia atual em evidência e os dias anteriores em cor cinza.|
+|6. O cliente seleciona uma data disponível. | 6. O sistema fecha o calendário e preenche o campo _"Data de check-in"_ com a data selecionada.|
+|7. O cliente cliente clica no campo _"Data de checkout"_. | 7. O sistema abre um calendário do mês a partir da data de check-in selecionada pelo cliente na ação 6.|
+|8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada, busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas e os exibe em uma lista onde cada hotel é exibido com os botões _"Detalhes do hotel"_ e _"Fazer reserva"_.|
+|9. Cliente escolhe um estabelecimento e clica em _"Fazer reserva"_ | 9. sistema redireciona o cliente para uma jornada de reserva.|
 
 #### Fluxos de exceção <a name = "fluxex1"></a>
 1. Cliente tenta buscar por uma cidade que não existe
