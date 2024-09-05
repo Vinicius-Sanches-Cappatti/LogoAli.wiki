@@ -1,21 +1,108 @@
 # Logo Ali
-Especificação de requisitos de sofware
-Versão 1.0
+## Especificação de requisitos de sofware
 
-# Índice
+### Índice
 1. [Objetivo do documento](#ancora_obj_doc)
 2. [Caso de uso 1: Pesquisar disponibilidades](#caso_de_uso1)
+   
+   2.1 [Especificação](#especificacao1)
+   
+   2.2 [Fluxo principal](#fluxp1)
+   
+   2.3 [Fluxo alternativo](#fluxal1)
+   
+   2.4 [Fluxo de exceção](#fluex1)
+
+   2.5 [Regras de negócio](#rn1)
+   
 3. [Caso de uso 2: Realizar uma reserva](#caso_de_uso2)
-4. [Caso de uso 3: Cancelar ou modificar reservas](#caso_de_uso3)
 
+   3.1 [Especificação](#especificacao2)
+   
+   3.2 [Fluxo principal](#fluxp2)
+   
+   3.3 [Fluxo alternativo](#fluxal2)
+   
+   3.4 [Fluxo de exceção](#fluex2)
 
-# Objetivo do documento <a name = "ancora_obj_doc"></a>
+   3.5 [Regras de negócio](#rn2)
 
+4. [Caso de uso 3: Cancelar reservas](#caso_de_uso3)
+   
+   4.1 [Especificação](#especificacao3)
+   
+   4.2 [Fluxo principal](#fluxp3)
+   
+   4.3 [Fluxo alternativo](#fluxal3)
+   
+   4.4 [Fluxo de exceção](#fluex3)
 
-# Caso de uso 1: Pesquisar disponibilidades <a name = "caso_de_uso1"></a>
+   4.5 [Regras de negócio](#rn3)
 
+### Objetivo do documento <a name = "ancora_obj_doc"></a>
 
-# Caso de uso 2: Realizar uma reserva <a name = "caso_de_uso2"></a>
+Esse documento tem como objetivo a especificação dos requisitos para o projeto **Logo Ali**.
 
+**Logo Ali** é um aplicativo que servirá como _marketplace_ voltado ao segmento de hotelaria, no qual viajantes poderão encontrar hotéis onde se hospedar durante suas viagens com diferentes padrões de preço e serviços em cada estabelecimento.
 
-# Caso de uso 3: Cancelar ou modificar reservas <a name = "caso_de_uso3"></a>
+![image](https://github.com/user-attachments/assets/ab5dd8f3-17ca-47c7-9c2a-61226f4f64c8)
+
+### Caso de uso 1: Pesquisar disponibilidades <a name = "caso_de_uso1"></a>
+
+#### Especificação <a name = "especificacao1"></a>
+|Especificação| Definição|
+|---|---|
+|**Identificador**|CSU001|
+|**Nome**|Pesquisar disponibilidades|
+|**Atores**|Cliente|
+|**Sumário**|O cliente pesquisa por hotéis com quartos disponíveis no local e data em que deseja viajar.|
+|**Complexidade**|GG|
+|**Regras de negócio**|O cliente não precisa estar logado no aplicativo para fazer a busca, basta acesso à internet para pesquisar pelos hotéis disponíveis. O sistema só poderá realizar uma busca após todos os dados estiverem preenchidos e se não houver hotéis disponíveis, haverá uma mensagem avisando o cliente.|
+|**Pré-condições**|Sistema capaz de ser acessado de forma online e capaz de realizar a busca por hotéis disponíveis no banco de dados.|
+|**Pós condições**|O cliente deve visualizar uma lista de hotéis disponíveis para reserva no período e local selecionado, ser capaz de visualizar informações detalhadas de cada estabelecimento e de iniciar a jornada de pedido de reserva.|
+|**Pontos de Inclusão**||
+|**Pontos de Extensão**||
+
+#### Fluxo principal <a name = "fluxp1"></a>
+|Ações do cliente| Ações do sistema|
+|----------------|-----------------|
+|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 3 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_ e _"Data de checkout"_.|
+|2. O cliente clica no campo _"Cidade de Destino"_.| 2. O sistema exibe uma barra de busca e, abaixo dela, uma lista com todas as cidades disponíveis para pesquisar ordenadas em ordem alfabética.|
+|3. O cliente busca por uma cidade na barra de busca. | 3. O sistema filtra as cidades da lista com base nos caracteres que o usuário insere na barra de pesquisa.|
+|4. O cliente seleciona uma das cidades exibidas. | 4. O sistema retorna para a tela inicial com o campo _"Cidade de Destino"_ preenchido.|
+|5. O cliente clica no campo _"Data de check-in"_. | 5. O sistema abre um calendário do mês atual.|
+|6. O cliente seleciona uma data disponível. | 6. O sistema fecha o calendário e preenche o campo _"Data de check-in"_ com a data selecionada.|
+|7. O cliente cliente clica no campo _"Data de checkout"_. | 7. O sistema abre um calendário do mês a partir da data de check-in selecionada pelo cliente na ação 6.|
+|8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada e realiza uma busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas com os botões _"Detalhes do hotel"_ e _"Fazer reserva"_.|
+|9. O cliente clica na opção _"Detalhes do hotel"_ de um dos hotéis disponíveis. | 9. O sistema direciona o cliente para a tela com mais informações do hotel selecionado e com outro atalho _"Fazer reserva"_.|
+|10. O cliente clica em _"Fazer reserva"_ dentro da tela de detalhes.| 10. O sistema redireciona o cliente para uma jornada de reserva.|
+
+#### Fluxos alternativos <a name = "fluxal1"></a>
+
+#### Fluxos de exceção <a name = "fluxex1"></a>
+
+#### Regras de negócio <a name = "rn1"></a>
+
+### Caso de uso 2: Realizar uma reserva <a name = "caso_de_uso2"></a>
+
+#### Especificação <a name = "especificacao2"></a>
+
+#### Fluxo principal <a name = "fluxp2"></a>
+
+#### Fluxos alternativos <a name = "fluxal2"></a>
+
+#### Fluxos de exceção <a name = "fluxex2"></a>
+
+#### Regras de negócio <a name = "rn2"></a>
+
+### Caso de uso 3: Cancelar reservas <a name = "caso_de_uso3"></a>
+
+#### Especificação <a name = "especificacao3"></a>
+
+#### Fluxo principal <a name = "fluxp3"></a>
+
+#### Fluxos alternativos <a name = "fluxal3"></a>
+
+#### Fluxos de exceção <a name = "fluxex3"></a>
+
+#### Regras de negócio <a name = "rn3"></a>
