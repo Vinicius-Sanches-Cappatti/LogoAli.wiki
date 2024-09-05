@@ -1,4 +1,4 @@
-# Encontra Hotel
+# Logo Ali
 Especificação de requisitos de sofware
 Versão 1.0
 
