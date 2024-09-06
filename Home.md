@@ -37,38 +37,42 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 #### Fluxo principal <a name = "fluxp1"></a>
 |Ações do cliente| Ações do sistema|
 |----------------|-----------------|
-|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 3 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_ e _"Data de checkout"_.|
+|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 5 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_, _"Data de checkout"_, _"Número de hóspedes"_ e _"Número de quartos"_.|
 |2. O cliente clica no campo _"Cidade de Destino"_.| 2. O sistema exibe uma barra de busca e, abaixo dela, uma lista com todas as cidades disponíveis para pesquisar ordenadas em ordem alfabética.|
 |3. O cliente busca por uma cidade na barra de busca. | 3. O sistema filtra as cidades da lista com base nos caracteres que o usuário insere na barra de pesquisa.|
-|4. O cliente seleciona uma das cidades exibidas. | 4. O sistema retorna para a tela inicial com o campo _"Cidade de Destino"_ preenchido.|
+|4. O cliente seleciona uma das cidades exibidas. | 4. O sistema retorna para a tela inicial com o campo _"Cidade de Destino"_ preenchido.| 
 |5. O cliente clica no campo _"Data de check-in"_. |  5. O sistema abre um calendário do mês atual com o dia atual em evidência e os dias anteriores em cor cinza.|
 |6. O cliente seleciona uma data disponível. | 6. O sistema fecha o calendário e preenche o campo _"Data de check-in"_ com a data selecionada.|
 |7. O cliente cliente clica no campo _"Data de checkout"_. | 7. O sistema abre um calendário do mês a partir da data de check-in selecionada pelo cliente na ação 6.|
-|8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada, busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas e os exibe em uma lista onde cada hotel é exibido com os botões _"Detalhes do hotel"_ e _"Fazer reserva"_.|
-|9. O cliente clica na opção _"Detalhes do hotel"_ de um dos hotéis disponíveis. | 9. O sistema direciona o cliente para a tela com mais informações do hotel selecionado e com outro atalho _"Fazer reserva"_.|
-|10. O cliente clica em _"Fazer reserva"_ dentro da tela de detalhes.| 10. O sistema redireciona o cliente para uma jornada de reserva.|
+|8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada.|
+|9. O cliente clica em _"Número de clientes"_ e seleciona um número de hóspedes válido. | 9. O sistema reconhece o número de hóspedes selecionados.|
+|10. O cliente clica em _"Número de quartos"_ e seleciona um número de quartos válido. | 10. O sistema reconhece o número de quartos selecionados. Após isso, busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas e os exibe em uma lista onde cada hotel é exibido com os botões _"Detalhes do hotel"_ e _"Fazer reserva"_.|
+|11. O cliente clica na opção _"Detalhes do hotel"_ de um dos hotéis disponíveis. | 11. O sistema direciona o cliente para a tela com mais informações do hotel selecionado e com outro atalho _"Fazer reserva"_.|
+|12. O cliente clica em _"Fazer reserva"_ dentro da tela de detalhes.| 12. O sistema redireciona o cliente para uma jornada de reserva.|
 
 #### Fluxos alternativos <a name = "fluxal1"></a>
 1. Cliente clica em _"Fazer reserva"_ sem passar pela tela de detalhes
 
 |Ações do cliente| Ações do sistema|
 |----------------|-----------------|
-|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 3 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_ e _"Data de checkout"_.|
+|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 5 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_, _"Data de checkout"_, _"Número de hóspedes"_ e _"Número de quartos"_.|
 |2. O cliente clica no campo _"Cidade de Destino"_.| 2. O sistema exibe uma barra de busca e, abaixo dela, uma lista com todas as cidades disponíveis para pesquisar ordenadas em ordem alfabética.|
 |3. O cliente busca por uma cidade na barra de busca. | 3. O sistema filtra as cidades da lista com base nos caracteres que o usuário insere na barra de pesquisa.|
-|4. O cliente seleciona uma das cidades exibidas. | 4. O sistema retorna para a tela inicial com o campo _"Cidade de Destino"_ preenchido.|
+|4. O cliente seleciona uma das cidades exibidas. | 4. O sistema retorna para a tela inicial com o campo _"Cidade de Destino"_ preenchido.| 
 |5. O cliente clica no campo _"Data de check-in"_. |  5. O sistema abre um calendário do mês atual com o dia atual em evidência e os dias anteriores em cor cinza.|
 |6. O cliente seleciona uma data disponível. | 6. O sistema fecha o calendário e preenche o campo _"Data de check-in"_ com a data selecionada.|
 |7. O cliente cliente clica no campo _"Data de checkout"_. | 7. O sistema abre um calendário do mês a partir da data de check-in selecionada pelo cliente na ação 6.|
-|8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada, busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas e os exibe em uma lista onde cada hotel é exibido com os botões _"Detalhes do hotel"_ e _"Fazer reserva"_.|
-|9. Cliente escolhe um estabelecimento e clica em _"Fazer reserva"_ | 9. sistema redireciona o cliente para uma jornada de reserva.|
+|8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada.|
+|9. O cliente clica em _"Número de clientes"_ e seleciona um número de hóspedes válido. | 9. O sistema reconhece o número de hóspedes selecionados.|
+|10. O cliente clica em _"Número de quartos"_ e seleciona um número de quartos válido. | 10. O sistema reconhece o número de quartos selecionados. Após isso, busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas e os exibe em uma lista onde cada hotel é exibido com os botões _"Detalhes do hotel"_ e _"Fazer reserva"_.|
+|12. O cliente clica em _"Fazer reserva"_ em algum hotel que ele escolhe.| 12. O sistema redireciona o cliente para uma jornada de reserva.|
 
 #### Fluxos de exceção <a name = "fluxex1"></a>
 1. Cliente tenta buscar por uma cidade que não existe
 
 |Ações do cliente| Ações do sistema|
 |----------------|-----------------|
-|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 3 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_ e _"Data de checkout"_.|
+|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 5 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_, _"Data de checkout"_, _"Número de hóspedes"_ e _"Número de quartos"_.|
 |2. O cliente clica no campo _"Cidade de Destino"_.| 2. O sistema exibe uma barra de busca e, abaixo dela, uma lista com todas as cidades disponíveis para pesquisar ordenadas em ordem alfabética.|
 |3. O cliente busca por uma cidade que não existe na barra de busca. | 3. O sistema exibe uma mensagem informando que não existem cidades correspondentes.|
 
@@ -76,7 +80,7 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 
 |Ações do cliente| Ações do sistema|
 |----------------|-----------------|
-|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 3 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_ e _"Data de checkout"_.|
+|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 5 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_, _"Data de checkout"_, _"Número de hóspedes"_ e _"Número de quartos"_.|
 |2. O cliente clica no campo _"Cidade de Destino"_.| 2. O sistema exibe uma barra de busca e, abaixo dela, uma lista com todas as cidades disponíveis para pesquisar ordenadas em ordem alfabética.|
 |3. O cliente busca por uma cidade na barra de busca. | 3. O sistema filtra as cidades da lista com base nos caracteres que o usuário insere na barra de pesquisa.|
 |4. O cliente seleciona uma das cidades exibidas. | 4. O sistema retorna para a tela inicial com o campo _"Cidade de Destino"_ preenchido.|
@@ -87,7 +91,7 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 
 |Ações do cliente| Ações do sistema|
 |----------------|-----------------|
-|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 3 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_ e _"Data de checkout"_.|
+|1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 5 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_, _"Data de checkout"_, _"Número de hóspedes"_ e _"Número de quartos"_.|
 |2. O cliente clica no campo _"Cidade de Destino"_.| 2. O sistema exibe uma barra de busca e, abaixo dela, uma lista com todas as cidades disponíveis para pesquisar ordenadas em ordem alfabética.|
 |3. O cliente busca por uma cidade na barra de busca. | 3. O sistema filtra as cidades da lista com base nos caracteres que o usuário insere na barra de pesquisa.|
 |4. O cliente seleciona uma das cidades exibidas. | 4. O sistema retorna para a tela inicial com o campo _"Cidade de Destino"_ preenchido.|
@@ -108,7 +112,9 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |5. O cliente clica no campo _"Data de check-in"_. | 5. O sistema abre um calendário do mês atual com o dia atual em evidência e os dias anteriores em cor cinza.|
 |6. O cliente seleciona uma data disponível. | 6. O sistema fecha o calendário e preenche o campo _"Data de check-in"_ com a data selecionada.|
 |7. O cliente cliente clica no campo _"Data de checkout"_. | 7. O sistema abre um calendário do mês a partir da data de check-in selecionada pelo cliente na ação 6.|
-|8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada e realiza uma busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas e exibe uma mensagem avisando que não há hotéis disponíveis|
+|8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada.|
+|9. O cliente clica em _"Número de clientes"_ e seleciona um número de hóspedes válido. | 9. O sistema reconhece o número de hóspedes selecionados.|
+|10. O cliente clica em _"Número de quartos"_ e seleciona um número de quartos válido. | 10. O sistema reconhece o número de quartos selecionados. Após isso, busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas. Como não há nenhum, o sistema exibe uma mensagem avisando que não há hotéis disponíveis.|
 
 #### Regras de negócio <a name = "rn1"></a>
 
@@ -117,7 +123,11 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |RN01 | O cliente não precisa estar logado para realizar a busca.|
 |RN02 | Não se pode buscar por hotéis disponíveis em datas já passadas.|
 |RN03 | A data de checkout selecionada deve ser posterior à data de check-in, portanto, o sistema não deve aceitar que o cliente selecione uma data de checkout anterior à de check-in.|
-|RN04 | Todo hotel demonstrado deve estar com reserva disponível por todo o período selecionado entre check-in e checkout. Hotéis disponíveis somente por parte do período selecionado não devem ser demonstrados.|
+|RN06 | Todos os hotéis demonstrados devem estar localizados na cidade selecionada pelo usuário no campo _"Cidade de Destino"_|
+|RN05 | Todo hotel demonstrado deve estar com reserva disponível por todo o período selecionado entre a _"Data de Check-in"_ e a _"Data de Checkout"_. Hotéis disponíveis somente por parte do período selecionado não devem ser demonstrados.|
+|RN06 | Todo hotel demonstrado deve estar com quartos disponíveis o suficiente para cobrir o número de quartos que o cliente selecionou no campo _"Número de quartos"_. Se o hotel tem quartos disponíveis, mas menos do que o que o cliente selecionou, não deve ser demonstrado na lista.|
+|RN07 | Na lista de hotéis disponíveis, deve-se exibir os botões _"Detalhes do Hotel"_ e _"Fazer reserva"_ junto a: uma foto do hotel, o nome do hotel e o preço da reserva e a nota dos usuários.|
+|RN08 | Ao se clicar no botão _"Detalhes do Hotel"_, o usuário será redirecionado para uma tela onde poderá visualizar: fotos do hotel, endereço do hotel, preço da diária e uma bio do hotel.|
 
 ### Caso de uso 2: Realizar uma reserva <a name = "caso_de_uso2"></a>
 
