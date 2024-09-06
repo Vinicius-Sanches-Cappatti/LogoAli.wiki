@@ -1,7 +1,4 @@
-# Logo Ali
-Especificação de requisitos de sofware
-
-### Índice
+# Índice
 1. [Objetivo do documento](#ancora_obj_doc)
 
 2. [Caso de uso 1: Pesquisar disponibilidades](#caso_de_uso1)
@@ -10,7 +7,7 @@ Especificação de requisitos de sofware
 
 4. [Caso de uso 3: Cancelar reservas](#caso_de_uso3)
 
-### Objetivo do documento <a name = "ancora_obj_doc"></a>
+# Objetivo do documento <a name = "ancora_obj_doc"></a>
 
 Esse documento tem como objetivo a especificação dos requisitos para o projeto **Logo Ali**.
 
@@ -18,9 +15,9 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 
 ![image](https://github.com/user-attachments/assets/ab5dd8f3-17ca-47c7-9c2a-61226f4f64c8)
 
-### Caso de uso 1: Pesquisar disponibilidades <a name = "caso_de_uso1"></a>
+# Caso de uso 1: Pesquisar disponibilidades <a name = "caso_de_uso1"></a>
 
-#### Especificação <a name = "especificacao1"></a>
+## Especificação <a name = "especificacao1"></a>
 |Especificação| Definição|
 |---|---|
 |**Identificador**|CSU001|
@@ -34,7 +31,7 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |**Pontos de Inclusão**|N/A|
 |**Pontos de Extensão**|N/A|
 
-#### Fluxo principal <a name = "fluxp1"></a>
+## Fluxo principal <a name = "fluxp1"></a>
 |Ações do cliente| Ações do sistema|
 |----------------|-----------------|
 |1. O cliente acessa o aplicativo sem um local ou data pré-selecionados.| 1. O sistema o recebe com uma mensagem de boas vindas e 5 campos interativos vazios: _"Cidade de Destino"_, _"Data de check-in"_, _"Data de checkout"_, _"Número de hóspedes"_ e _"Número de quartos"_.|
@@ -50,7 +47,7 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |11. O cliente clica na opção _"Detalhes do hotel"_ de um dos hotéis disponíveis. | 11. O sistema direciona o cliente para a tela com mais informações do hotel selecionado e com outro atalho _"Fazer reserva"_.|
 |12. O cliente clica em _"Fazer reserva"_ dentro da tela de detalhes.| 12. O sistema redireciona o cliente para uma jornada de reserva.|
 
-#### Fluxos alternativos <a name = "fluxal1"></a>
+## Fluxos alternativos <a name = "fluxal1"></a>
 1. Cliente clica em _"Fazer reserva"_ sem passar pela tela de detalhes
 
 |Ações do cliente| Ações do sistema|
@@ -67,7 +64,7 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |10. O cliente clica em _"Número de quartos"_ e seleciona um número de quartos válido. | 10. O sistema reconhece o número de quartos selecionados. Após isso, busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas e os exibe em uma lista onde cada hotel é exibido com os botões _"Detalhes do hotel"_ e _"Fazer reserva"_.|
 |12. O cliente clica em _"Fazer reserva"_ em algum hotel que ele escolhe.| 12. O sistema redireciona o cliente para uma jornada de reserva.|
 
-#### Fluxos de exceção <a name = "fluxex1"></a>
+## Fluxos de exceção <a name = "fluxex1"></a>
 1. Cliente tenta buscar por uma cidade que não existe
 
 |Ações do cliente| Ações do sistema|
@@ -116,7 +113,7 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |9. O cliente clica em _"Número de clientes"_ e seleciona um número de hóspedes válido. | 9. O sistema reconhece o número de hóspedes selecionados.|
 |10. O cliente clica em _"Número de quartos"_ e seleciona um número de quartos válido. | 10. O sistema reconhece o número de quartos selecionados. Após isso, busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas. Como não há nenhum, o sistema exibe uma mensagem avisando que não há hotéis disponíveis.|
 
-#### Regras de negócio <a name = "rn1"></a>
+## Regras de negócio <a name = "rn1"></a>
 
 |Número | Regra de negócio |
 |---|---|
@@ -129,26 +126,26 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |RN07 | Na lista de hotéis disponíveis, deve-se exibir os botões _"Detalhes do Hotel"_ e _"Fazer reserva"_ junto a: uma foto do hotel, o nome do hotel e o preço da reserva e a nota dos usuários.|
 |RN08 | Ao se clicar no botão _"Detalhes do Hotel"_, o usuário será redirecionado para uma tela onde poderá visualizar: fotos do hotel, endereço do hotel, preço da diária e uma bio do hotel.|
 
-### Caso de uso 2: Realizar uma reserva <a name = "caso_de_uso2"></a>
+# Caso de uso 2: Realizar uma reserva <a name = "caso_de_uso2"></a>
 
-#### Especificação <a name = "especificacao2"></a>
+## Especificação <a name = "especificacao2"></a>
 
-#### Fluxo principal <a name = "fluxp2"></a>
+## Fluxo principal <a name = "fluxp2"></a>
 
-#### Fluxos alternativos <a name = "fluxal2"></a>
+## Fluxos alternativos <a name = "fluxal2"></a>
 
-#### Fluxos de exceção <a name = "fluxex2"></a>
+## Fluxos de exceção <a name = "fluxex2"></a>
 
-#### Regras de negócio <a name = "rn2"></a>
+## Regras de negócio <a name = "rn2"></a>
 
-### Caso de uso 3: Cancelar reservas <a name = "caso_de_uso3"></a>
+# Caso de uso 3: Cancelar reservas <a name = "caso_de_uso3"></a>
 
-#### Especificação <a name = "especificacao3"></a>
+## Especificação <a name = "especificacao3"></a>
 
-#### Fluxo principal <a name = "fluxp3"></a>
+## Fluxo principal <a name = "fluxp3"></a>
 
-#### Fluxos alternativos <a name = "fluxal3"></a>
+## Fluxos alternativos <a name = "fluxal3"></a>
 
-#### Fluxos de exceção <a name = "fluxex3"></a>
+## Fluxos de exceção <a name = "fluxex3"></a>
 
-#### Regras de negócio <a name = "rn3"></a>
+## Regras de negócio <a name = "rn3"></a>
