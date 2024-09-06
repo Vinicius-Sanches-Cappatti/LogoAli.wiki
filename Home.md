@@ -6,39 +6,9 @@ Especificação de requisitos de sofware
 
 2. [Caso de uso 1: Pesquisar disponibilidades](#caso_de_uso1)
 
-   2.1 [Especificação](#especificacao1)
-   
-   2.2 [Fluxo principal](#fluxp1)
-   
-   2.3 [Fluxo alternativo](#fluxal1)
-   
-   2.4 [Fluxo de exceção](#fluex1)
-
-   2.5 [Regras de negócio](#rn1)
-
 3. [Caso de uso 2: Realizar uma reserva](#caso_de_uso2)
 
-   3.1 [Especificação](#especificacao2)
-   
-   3.2 [Fluxo principal](#fluxp2)
-   
-   3.3 [Fluxo alternativo](#fluxal2)
-   
-   3.4 [Fluxo de exceção](#fluex2)
-
-   3.5 [Regras de negócio](#rn2)
-
 4. [Caso de uso 3: Cancelar reservas](#caso_de_uso3)
-   
-   4.1 [Especificação](#especificacao3)
-   
-   4.2 [Fluxo principal](#fluxp3)
-   
-   4.3 [Fluxo alternativo](#fluxal3)
-   
-   4.4 [Fluxo de exceção](#fluex3)
-
-   4.5 [Regras de negócio](#rn3)
 
 ### Objetivo do documento <a name = "ancora_obj_doc"></a>
 
@@ -61,8 +31,8 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |**Regras de negócio**|O cliente não precisa estar logado no aplicativo para fazer a busca, basta acesso à internet para pesquisar pelos hotéis disponíveis. O sistema só poderá realizar uma busca após todos os dados estiverem preenchidos e se não houver hotéis disponíveis, haverá uma mensagem avisando o cliente.|
 |**Pré-condições**|Sistema capaz de ser acessado de forma online e capaz de realizar a busca por hotéis disponíveis no banco de dados.|
 |**Pós condições**|O cliente deve visualizar uma lista de hotéis disponíveis para reserva no período e local selecionado, ser capaz de visualizar informações detalhadas de cada estabelecimento e de iniciar a jornada de pedido de reserva.|
-|**Pontos de Inclusão**||
-|**Pontos de Extensão**||
+|**Pontos de Inclusão**|N/A|
+|**Pontos de Extensão**|N/A|
 
 #### Fluxo principal <a name = "fluxp1"></a>
 |Ações do cliente| Ações do sistema|
@@ -141,6 +111,13 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |8. O cliente seleciona uma data de checkout válida. | 8. O sistema fecha o calendário e preenche o campo _"Data de checkout"_ com a data selecionada e realiza uma busca por hotéis da cidade selecionada e com quartos disponíveis para reserva entre as datas de check-in e checkout selecionadas e exibe uma mensagem avisando que não há hotéis disponíveis|
 
 #### Regras de negócio <a name = "rn1"></a>
+
+|Número | Regra de negócio |
+|---|---|
+|RN01 | O cliente não precisa estar logado para realizar a busca.|
+|RN02 | Não se pode buscar por hotéis disponíveis em datas já passadas.|
+|RN03 | A data de checkout selecionada deve ser posterior à data de check-in, portanto, o sistema não deve aceitar que o cliente selecione uma data de checkout anterior à de check-in.|
+|RN04 | Todo hotel demonstrado deve estar com reserva disponível por todo o período selecionado entre check-in e checkout. Hotéis disponíveis somente por parte do período selecionado não devem ser demonstrados.|
 
 ### Caso de uso 2: Realizar uma reserva <a name = "caso_de_uso2"></a>
 
