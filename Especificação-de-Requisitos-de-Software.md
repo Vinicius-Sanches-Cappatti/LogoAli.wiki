@@ -1,4 +1,3 @@
-3. Logo Ali: Especificação de requisitos de software
 # Índice
 1. [Objetivo do documento](#ancora_obj_doc)
 

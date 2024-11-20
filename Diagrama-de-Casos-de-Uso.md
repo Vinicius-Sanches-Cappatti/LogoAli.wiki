@@ -1,5 +1,3 @@
-2. Diagrama UML
-
 # Logo Ali
 
 O aplicativo Logo Ali é projetado para ser uma plataforma em que viajantes podem encontrar hospedagens profissionais de qualidade.

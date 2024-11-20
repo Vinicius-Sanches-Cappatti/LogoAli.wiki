@@ -1,4 +1,3 @@
-4. Logo Ali: Diagrama de Classes de Domínio
 # Diagrama de classes
 
 ![image](https://github.com/user-attachments/assets/2aa871bd-ef6b-44cd-a2cd-c09a0b892522)

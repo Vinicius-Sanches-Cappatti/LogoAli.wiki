@@ -2,12 +2,12 @@
 
 ## Índice
 
-- [Proposta de Tema](Proposta-de-tema)
-- [Especificação de Requisitos](Especificação-requisitos)
-- [Diagrama UML](Diagrama-UML)
-- [Diagrama de Classes de Domínio](Classes-dominio)
-- [Diagramas dos Casos de Uso](Diagrama-casos-deuso)
-- [Diagramas de Sequência](Diagrama-sequencial)
+- [Quem Somos](Quem-Somos)
+- [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
+- [Especificação de Requisitos](Especificação-de-Requisitos-de-Software)
+- [Diagrama de Classes de Domínio](Diagrama-de-Classe-de-Domínio)
+- [Diagramas de Sequência](Diagrama-de-Sequência)
+- [Diagramas de Classe de Projeto](Diagrama-de-classes-de-Projeto)
 
 ## Casos de Uso
 

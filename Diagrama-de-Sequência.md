@@ -1,5 +1,3 @@
-6. Diagrama de Sequência Inicial
-
 # Diagramas de Sequência e Classes
 
 ## 1. Cadastrar Acomodação

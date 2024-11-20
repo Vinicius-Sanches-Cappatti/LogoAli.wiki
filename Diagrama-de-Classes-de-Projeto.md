@@ -1,5 +1,3 @@
-5. Diagramas dos Casos de Uso
-
 # Caso de uso 1: Cadastrar Acomodação
 
 ## Diagrama de Sequência

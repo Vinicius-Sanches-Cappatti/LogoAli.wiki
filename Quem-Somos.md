@@ -1,5 +1,3 @@
-1. Proposta de tema: Aplicativo de Reserva de Hotéis
-
 # Integrantes
 <div align="center"> 
   <img src="https://avatars.githubusercontent.com/u/107147086?v=4&size=150" alt="Gustavo Nascimento Siqueira" width="150" style="border-radius: 50%;"> 
