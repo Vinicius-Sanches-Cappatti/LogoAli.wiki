@@ -136,12 +136,12 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 ## Fluxo principal <a name = "fluxp3"></a>
 |Ações do cliente| Ações do sistema|Protótipo|
 |----------------|-----------------|--------|
-|1. O cliente acessa a aba "Minhas Reservas".|1. O sistema exibe uma lista das reservas ativas do cliente.|[Login](login.png)|
-|2. O cliente seleciona a reserva que deseja cancelar.|2. O sistema exibe os detalhes da reserva e a opção "Cancelar Reserva".|
-|3. O cliente clica na opção "Cancelar Reserva".|3. O sistema verifica a elegibilidade do cancelamento, de acordo com as políticas do anfitrião.|
-|4. O cliente visualiza informações sobre eventuais taxas de cancelamento.|4. O sistema exibe informações detalhadas sobre possíveis taxas de cancelamento e solicita confirmação do cliente para proceder.|
+|1. O cliente acessa a aba "Minhas Reservas".|1. O sistema exibe uma lista das reservas ativas do cliente.|[Reserva](minhas-reservas.png)|
+|2. O cliente seleciona a reserva que deseja cancelar.|2. O sistema exibe os detalhes da reserva e a opção "Cancelar Reserva".|[Detalhes](detalhes-reserva.png)|
+|3. O cliente clica na opção "Cancelar Reserva".|3. O sistema verifica a elegibilidade do cancelamento, de acordo com as políticas do anfitrião.||
+|4. O cliente visualiza informações sobre eventuais taxas de cancelamento.|4. O sistema exibe informações detalhadas sobre possíveis taxas de cancelamento e solicita confirmação do cliente para proceder.|[Confirmar Cancelamento](confirmar-cancelamento.png)|
 |5. O cliente confirma o cancelamento após revisar as informações sobre taxas.|5. O sistema processa o cancelamento e atualiza a disponibilidade do anfitrião.|
-|6. O cliente recebe uma confirmação de que a reserva foi cancelada.|6. O sistema atualiza a situação da reserva para "Cancelada" e envia uma notificação ao cliente confirmando o cancelamento.|
+|6. O cliente recebe uma confirmação de que a reserva foi cancelada.|6. O sistema atualiza a situação da reserva para "Cancelada" e envia uma notificação ao cliente confirmando o cancelamento.|[Confirmação](reserva-cancelada.png)|
 
 ## Fluxos alternativos <a name = "fluxal3"></a>
 |Ações do cliente| Ações do sistema|
