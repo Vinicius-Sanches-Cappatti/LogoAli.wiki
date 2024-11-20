@@ -30,8 +30,6 @@ Imagem disponível em: [Realizar Reserva](https://github.com/user-attachments/as
 
 ## Diagrama de Sequência
 
-![LogoAliProjeto (1)](https://github.com/user-attachments/assets/adf49256-0a1f-425e-802e-fe49883ed297)
-
-Imagem disponível em: [Cancelar reserva](https://github.com/user-attachments/assets/adf49256-0a1f-425e-802e-fe49883ed297)
+![diagrama-de-classe-de-projeto-cancelar-reserva](diagrama-de-classe-de-projeto-cancelar-reserva.png)
 
 ## Diagrama de Classes
