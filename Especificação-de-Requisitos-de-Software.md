@@ -117,7 +117,7 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 | RN02 |O sistema verifica a disponibilidade das datas antes de prosseguir com o pagamento.|
 | RN03 |Reservas para datas de estadia passadas ou incompletas não são permitidas.|
 
-# Caso de uso 3: Cancelar reserva <a name = "caso_de_uso3"></a>
+# Caso de uso 3: (Hóspede) Cancelar reserva <a name = "caso_de_uso3"></a>
 
 ## Especificação <a name = "especificacao3"></a> 
 |Especificação| Definição|
