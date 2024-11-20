@@ -28,8 +28,6 @@ Imagem disponível em: [Realizar Reserva](https://github.com/user-attachments/as
 
 # Caso de uso 3: Cancelar reserva
 
-## Diagrama de Sequência
+## Diagrama de Classes de Projeto
 
 ![diagrama-de-classe-de-projeto-cancelar-reserva](diagrama-de-classe-de-projeto-cancelar-reserva.png)
-
-## Diagrama de Classes
