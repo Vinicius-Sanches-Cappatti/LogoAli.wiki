@@ -23,3 +23,9 @@
 
 ### Diagrama de Sequência detalhado
 ![Diagrama Sequencia principal](diagrama-sequencia01-cancelar-reserva.png)
+
+Ref 4.1.4 Cancelamento sem estorno
+![Diagrama Sequencia Ref 4.1.4 Cancelamento sem estorno](diagrama-sequencia02-cancelar-reserva.png)
+
+Ref 4.1.5 Cancelamento com estorno parcial
+![Diagrama Sequencia Ref 4.1.5 Cancelamento com estorno parcial](diagrama-sequencia03-cancelar-reserva.png)
