@@ -6,9 +6,9 @@ O **Logo Ali** é um aplicativo voltado ao segmento de hotelaria, onde viajantes
 
 ## Links Rápidos
 
-- [Quem Somos](Quem-Somos.md)
-- [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso.md)
-- [Especificação de Requisitos](Especificação-de-Requisitos-de-Software.md)
-- [Diagrama de Classes de Domínio](Diagrama-de-Classe-de-Domínio.md)
-- [Diagramas de Sequência](Diagrama-de-Sequência.md)
-- [Diagramas de Classe de Projeto](Diagrama-de-classes-de-Projeto.md)
+- [Quem Somos](Quem-Somos)
+- [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
+- [Especificação de Requisitos](Especificação-de-Requisitos-de-Software)
+- [Diagrama de Classes de Domínio](Diagrama-de-Classe-de-Domínio)
+- [Diagramas de Sequência](Diagrama-de-Sequência)
+- [Diagramas de Classe de Projeto](Diagrama-de-classes-de-Projeto)
