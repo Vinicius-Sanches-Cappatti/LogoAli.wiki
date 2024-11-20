@@ -22,4 +22,4 @@
 ![Cancelar Reserva](https://github.com/user-attachments/assets/adf49256-0a1f-425e-802e-fe49883ed297)
 
 ### Diagrama de Sequência detalhado
-![Realizar Reserva](https://github.com/user-attachments/assets/10be1122-b7de-46c0-bec8-65093166bccc)
+![Diagrama Sequencia principal](diagrama-sequencia01-cancelar-reserva.png)
