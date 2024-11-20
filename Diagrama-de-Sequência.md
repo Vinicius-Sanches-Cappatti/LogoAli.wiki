@@ -18,14 +18,18 @@
 
 ## 3. Cancelar Reserva
 
-### Diagrama de Sequência inicial
-![Diagrama Sequencia inicial](diagrama-sequencia-inical-cancelar-reserva.png)
+### 3.1 Diagrama de Sequência
 
-### Diagrama de Sequência detalhado
-![Diagrama Sequencia principal](diagrama-sequencia01-cancelar-reserva.png)
+#### Diagrama de Sequência Inicial
+![Diagrama Sequência Inicial](diagrama-sequencia-inical-cancelar-reserva.png)
 
-Ref 4.1.4 Cancelamento sem estorno
-![Diagrama Sequencia Ref 4.1.4 Cancelamento sem estorno](diagrama-sequencia02-cancelar-reserva.png)
+#### Diagrama de Sequência Detalhado
+![Diagrama Sequência Detalhado](diagrama-sequencia01-cancelar-reserva.png)
 
-Ref 4.1.5 Cancelamento com estorno parcial
-![Diagrama Sequencia Ref 4.1.5 Cancelamento com estorno parcial](diagrama-sequencia03-cancelar-reserva.png)
+### 3.2 Referências de Cancelamento
+
+#### Ref 4.1.4 Cancelamento sem Estorno
+![Diagrama Sequência Ref 4.1.4 Cancelamento sem Estorno](diagrama-sequencia02-cancelar-reserva.png)
+
+#### Ref 4.1.5 Cancelamento com Estorno Parcial
+![Diagrama Sequência Ref 4.1.5 Cancelamento com Estorno Parcial](diagrama-sequencia03-cancelar-reserva.png)
