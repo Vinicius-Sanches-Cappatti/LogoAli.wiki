@@ -14,7 +14,7 @@
 ![Realizar Reserva](https://github.com/user-attachments/assets/10be1122-b7de-46c0-bec8-65093166bccc)
 
 ### Diagrama de Sequência detalhado
-![Realizar Reserva](https://github.com/user-attachments/assets/10be1122-b7de-46c0-bec8-65093166bccc)
+![LogoAliProjeto (6)](https://github.com/user-attachments/assets/10ed51a8-db42-4635-91e5-9aa653cfc85c)
 
 ## 3. Cancelar Reserva
 
