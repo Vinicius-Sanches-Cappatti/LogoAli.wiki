@@ -134,9 +134,9 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |**Pontos de Extensão**|Atualização de disponibilidade|
 
 ## Fluxo principal <a name = "fluxp3"></a>
-|Ações do cliente| Ações do sistema|
-|----------------|-----------------|
-|1. O cliente acessa a aba "Minhas Reservas".|1. O sistema exibe uma lista das reservas ativas do cliente.|
+|Ações do cliente| Ações do sistema|Protótipo|
+|----------------|-----------------|--------|
+|1. O cliente acessa a aba "Minhas Reservas".|1. O sistema exibe uma lista das reservas ativas do cliente.|[Login](login.png)|
 |2. O cliente seleciona a reserva que deseja cancelar.|2. O sistema exibe os detalhes da reserva e a opção "Cancelar Reserva".|
 |3. O cliente clica na opção "Cancelar Reserva".|3. O sistema verifica a elegibilidade do cancelamento, de acordo com as políticas do anfitrião.|
 |4. O cliente visualiza informações sobre eventuais taxas de cancelamento.|4. O sistema exibe informações detalhadas sobre possíveis taxas de cancelamento e solicita confirmação do cliente para proceder.|
