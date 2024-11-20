@@ -11,12 +11,20 @@
 
 ## Casos de Uso
 
-- [Cadastrar Acomodação](Diagrama-casos-deuso#caso-de-uso-1-cadastrar-acomodação)
-- [Realizar Reserva](Diagrama-casos-deuso#caso-de-uso-2-realizar-reserva)
-- [Cancelar Reserva](Diagrama-casos-deuso#caso-de-uso-3-cancelar-reserva)
+### Cadastrar Acomodação
+- [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso#caso-de-uso-1-cadastrar-acomodação)
+- [Especificação de Requisitos](Especificação-de-Requisitos-de-Software#caso_de_uso1)
+- [Diagrama de Sequência](Diagrama-de-Sequência#1-cadastrar-acomodação)
+- [Diagrama de Classe de Projeto](Diagrama-de-classes-de-Projeto#caso-de-uso-1-cadastrar-acomodação)
 
-## Diagramas de Sequência
+### Realizar Reserva
+- [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso#caso-de-uso-2-realizar-reserva)
+- [Especificação de Requisitos](Especificação-de-Requisitos-de-Software#caso_de_uso2)
+- [Diagrama de Sequência](Diagrama-de-Sequência#2-realizar-reserva)
+- [Diagrama de Classe de Projeto](Diagrama-de-classes-de-Projeto#caso-de-uso-2-realizar-reserva)
 
-- [Cadastrar Acomodação](Diagrama-sequencial#1-cadastrar-acomodação)
-- [Realizar Reserva](Diagrama-sequencial#2-realizar-reserva)
-- [Cancelar Reserva](Diagrama-sequencial#3-cancelar-reserva)
+### Cancelar Reserva
+- [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso#caso-de-uso-3-cancelar-reserva)
+- [Especificação de Requisitos](Especificação-de-Requisitos-de-Software#caso_de_uso3)
+- [Diagrama de Sequência](Diagrama-de-Sequência#3-cancelar-reserva)
+- [Diagrama de Classe de Projeto](Diagrama-de-classes-de-Projeto#caso-de-uso-3-cancelar-reserva)
