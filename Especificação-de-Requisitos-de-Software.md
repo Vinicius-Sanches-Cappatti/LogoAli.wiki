@@ -126,8 +126,8 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |**Nome**|Cancelar Reserva|
 |**Atores**|Cliente, Anfitrião|
 |**Sumário**|O cliente cancela uma reserva previamente realizada. O sistema processa o cancelamento e atualiza a disponibilidade das acomodações.|
-|**Complexidade**|Alta|
-|**Regras de negócio**|O cliente pode cancelar uma reserva apenas antes da data de check-in. O sistema informará o cliente sobre eventuais taxas ou penalidades aplicáveis ao cancelamento, conforme as políticas do Anfitrião.|
+|**Complexidade**|Média|
+|**Regras de negócio**|RN01 RN02 RN03 RN04 RN05 RN06|
 |**Pré-condições**|O cliente deve estar logado e ter uma reserva ativa.|
 |**Pós-condições**|A reserva será cancelada, a disponibilidade do anfitrião será atualizada, e o cliente será informado sobre a situação do cancelamento e possíveis implicações financeiras.|
 |**Pontos de Inclusão**|N/A|
@@ -138,9 +138,9 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |----------------|-----------------|
 |1. O cliente acessa a aba "Minhas Reservas".|1. O sistema exibe uma lista das reservas ativas do cliente.|
 |2. O cliente seleciona a reserva que deseja cancelar.|2. O sistema exibe os detalhes da reserva e a opção "Cancelar Reserva".|
-|3. O cliente clica na opção "Cancelar Reserva".|3. O sistema solicita confirmação do cliente para proceder com o cancelamento.|
-|4. O cliente confirma o cancelamento.|4. O sistema verifica a elegibilidade do cancelamento, de acordo com as políticas do anfitrião.|
-|5. O cliente visualiza informações sobre eventuais taxas de cancelamento.|5. O sistema processa o cancelamento e atualiza a disponibilidade do anfitrião.|
+|3. O cliente clica na opção "Cancelar Reserva".|3. O sistema verifica a elegibilidade do cancelamento, de acordo com as políticas do anfitrião.|
+|4. O cliente visualiza informações sobre eventuais taxas de cancelamento.|4. O sistema exibe informações detalhadas sobre possíveis taxas de cancelamento e solicita confirmação do cliente para proceder.|
+|5. O cliente confirma o cancelamento após revisar as informações sobre taxas.|5. O sistema processa o cancelamento e atualiza a disponibilidade do anfitrião.|
 |6. O cliente recebe uma confirmação de que a reserva foi cancelada.|6. O sistema atualiza a situação da reserva para "Cancelada" e envia uma notificação ao cliente confirmando o cancelamento.|
 
 ## Fluxos alternativos <a name = "fluxal3"></a>
@@ -164,3 +164,4 @@ Esse documento tem como objetivo a especificação dos requisitos para o projeto
 |RN03|Reservas não podem ser canceladas após o cliente já ter realizado o Check-In.|
 |RN04|O sistema deve informar o cliente sobre as políticas de cancelamento do hotel, incluindo possíveis taxas ou penalidades.|
 |RN05|O sistema deve atualizar a disponibilidade do hotel após o cancelamento da reserva.|
+|RN06|O sistema deve notificar o anfitrião|
