@@ -1,4 +1,4 @@
-# Logo Ali Wiki
+# [Logo Ali Wiki](/)
 
 ## Índice
 
