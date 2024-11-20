@@ -1,4 +1,4 @@
-# [Logo Ali Wiki](/)
+# [Logo Ali Wiki](https://github.com/Vinicius-Sanches-Cappatti/LogoAli/wiki/)
 
 ## Índice
 
