@@ -11,10 +11,13 @@
 ## 2. Realizar Reserva
 
 ### Diagrama de Sequência inicial
-![Realizar Reserva](https://github.com/user-attachments/assets/10be1122-b7de-46c0-bec8-65093166bccc)
+
 
 ### Diagrama de Sequência detalhado
-![LogoAliProjeto (6)](https://github.com/user-attachments/assets/10ed51a8-db42-4635-91e5-9aa653cfc85c)
+
+![Diagrama detalhado de login e detalhes](https://github.com/user-attachments/assets/b0a217e8-044f-4c72-bc21-9f85ff2c68c9)
+
+![Diagrama detalhada da reserva](https://github.com/user-attachments/assets/ca918502-cb10-4738-812f-26f0596e6570)
 
 ## 3. Cancelar Reserva
 
