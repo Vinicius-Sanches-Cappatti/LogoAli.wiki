@@ -17,7 +17,11 @@
 
 ![Diagrama detalhado de login e detalhes](https://github.com/user-attachments/assets/b0a217e8-044f-4c72-bc21-9f85ff2c68c9)
 
+O diagrama acima detalha os processos de login, busca por acomodações disponíveis e consultar os detalhes e informações de cada acomodação.
+
 ![Diagrama detalhada da reserva](https://github.com/user-attachments/assets/ca918502-cb10-4738-812f-26f0596e6570)
+
+O diagrama acima detalha o processo do cliente de reservar uma acomodação, realizando o pagamento. O sistema notifica tanto o hóspede quanto o anfitrião (dono da acomodação) da reserva realizada.
 
 ## 3. Cancelar Reserva
 
