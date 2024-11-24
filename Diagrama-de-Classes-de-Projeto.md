@@ -14,10 +14,6 @@ Imagem disponível em: [Cadastrar Acomodações](https://github.com/user-attachm
 
 # Caso de uso 2: Realizar reserva
 
-## Diagrama de Sequência
-
-![LogoAliProjeto (4)](https://github.com/user-attachments/assets/10be1122-b7de-46c0-bec8-65093166bccc)
-
 Imagem disponível em: [Realizar Reserva](https://github.com/user-attachments/assets/10be1122-b7de-46c0-bec8-65093166bccc)
 
 ## Diagrama de Classes
