@@ -12,11 +12,11 @@
 
 ### Diagrama de Sequência inicial
 
-![Realizar reserva: diagrama inicial](https://github.com/user-attachments/assets/b37c7d46-6689-40df-ae15-e71da16635d3)
+![image](https://github.com/user-attachments/assets/9359d9d5-d370-4b1c-811d-ce0ae47c8be9)
 
 ### Diagrama de Sequência detalhado
 
-![Diagrama detalhado de login e detalhes](https://github.com/user-attachments/assets/b0a217e8-044f-4c72-bc21-9f85ff2c68c9)
+![image](https://github.com/user-attachments/assets/ae091b6c-8911-4692-acbb-1a733d3e7239)
 
 O diagrama acima detalha os processos de login, busca por acomodações disponíveis e consultar os detalhes e informações de cada acomodação.
 
