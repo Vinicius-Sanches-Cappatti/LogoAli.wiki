@@ -12,7 +12,7 @@
 
 ### Diagrama de Sequência inicial
 
-![Realizar reserva: diagrama inicial](https://github.com/user-attachments/assets/4e7d1108-b738-4bf3-b71c-21623903eb68)
+![Realizar reserva: diagrama inicial](https://github.com/user-attachments/assets/b37c7d46-6689-40df-ae15-e71da16635d3)
 
 ### Diagrama de Sequência detalhado
 
