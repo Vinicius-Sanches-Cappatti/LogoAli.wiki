@@ -16,9 +16,9 @@ Imagem disponível em: [Cadastrar Acomodações](https://github.com/user-attachm
 
 ## Diagrama de Classes
 
-![LogoAliProjeto (5)](https://github.com/user-attachments/assets/8be93963-b810-4b9e-9357-c8383da81315)
+![image](https://github.com/user-attachments/assets/b1929c3d-bf42-4e5c-881b-86a164803232)
 
-Imagem disponível em: [Realizar Reserva](https://github.com/user-attachments/assets/8be93963-b810-4b9e-9357-c8383da81315)
+Imagem disponível em: [Realizar Reserva](https://github.com/user-attachments/assets/b1929c3d-bf42-4e5c-881b-86a164803232)
 
 # Caso de uso 3: Cancelar reserva
 
