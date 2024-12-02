@@ -3,7 +3,7 @@
 
 ![Cadastrar Acomodações](https://github.com/user-attachments/assets/e578cf11-ec73-4b18-ae3d-561fd173a96a)
 
-Imagem disponível em: 
+Imagem disponível em: [Cadastrar Acomodações](https://github.com/Vinicius-Sanches-Cappatti/LogoAli/blob/main/classe_Cadastrar.png)
 
 # Caso de uso 2: Realizar reserva
 
