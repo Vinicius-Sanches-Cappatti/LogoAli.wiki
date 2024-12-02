@@ -5,6 +5,8 @@
 ### Diagrama de Sequência inicial
 ![Cadastrar Acomodações](https://github.com/user-attachments/assets/b7ffd626-2874-4469-b623-4c089983d72e)
 
+Imagem disponível em: [Cadastrar Acomodações](https://github.com/Vinicius-Sanches-Cappatti/LogoAli/blob/main/DiagramaSequenciaCadastrar.jpg)
+
 ### Diagrama de Sequência detalhado
 ![Cadastrar Acomodações](https://github.com/user-attachments/assets/b81c7b14-e533-4ac6-b9cb-ca6e5dcd9678)
 
