@@ -8,6 +8,8 @@
 ### Diagrama de Sequência detalhado
 ![Cadastrar Acomodações](https://github.com/user-attachments/assets/b81c7b14-e533-4ac6-b9cb-ca6e5dcd9678)
 
+Imagem disponível em: [Cadastrar Acomodações](https://github.com/Vinicius-Sanches-Cappatti/LogoAli/blob/main/sequencia_Cadastrar.png)
+
 ## 2. Realizar Reserva
 
 ### Diagrama de Sequência inicial
